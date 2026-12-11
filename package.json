@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "setup:private": "node scripts/setup-private-env.mjs"
+    "lint": "eslint"
   },
   "dependencies": {
     "framer-motion": "^15.0.2",

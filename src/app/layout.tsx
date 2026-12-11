@@ -33,7 +33,7 @@ const punjabi = Noto_Serif_Gurmukhi({
 
 export const metadata: Metadata = {
   title: "Us, On Repeat. — A little piece of my heart",
-  description: "A private little universe, made with love by Simran.",
+  description: "A little universe, made with love by Simran for Parneet.",
   robots: { index: false, follow: false, noarchive: true, nosnippet: true },
 };
 

@@ -1,10 +1,8 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { isAuthenticated } from "@/lib/auth";
 import { memories } from "@/lib/memories";
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
-  if (!(await isAuthenticated())) return new Response("Unauthorized", { status: 401, headers: { "Cache-Control": "no-store" } });
   const { id } = await params;
   if (id === "rose-portrait") {
     try {
